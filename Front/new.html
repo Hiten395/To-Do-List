@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Action items</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+      <header>
+        <h1 id="head">🏡 Home</h1>
+        <button onclick="toggleTheme()">Toggle Mode</button>
+      </header>
+
+      <main id = "main">
+        <input id = "startinput" type="text">
+        <button id = "start" onclick="Start()">Start</button>
+        <button id = "new" onclick="New()">New User</button>
+        <p id="notif"></p>
+      </main>
+
+      <footer>Built for students • Minimal • Mindful</footer>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+      <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773" alt="Relaxing nature" />
+      <h2>Build Calm. Build Consistency.</h2>
+      <p>
+        Small habits done daily create massive change.  
+        Stay focused, stay mindful, and let progress follow naturally.
+      </p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
